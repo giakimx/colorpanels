@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Colorpanels gives your Mac windows colored borders in Mission Control so you can find the right one at a glance.">
+  <title>Colorpanels for Mac</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar wrap">
+    <a class="brand" href="index.html"><img src="icon.svg" alt="" width="26" height="26">Colorpanels</a>
+    <a class="source" href="https://github.com/giakimx/colorpanels" aria-label="Colorpanels on GitHub">
+      <svg width="23" height="23" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+      </svg>
+    </a>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <h1 id="headline">Find your window.<br><span>By color.</span></h1>
+      <p>Give look-alike windows their own colors in Mission Control. Spot the one you want and get back to what you were doing.</p>
+      <a class="download" href="Colorpanels-0.21.zip" download>
+        <span class="download-icon" aria-hidden="true"></span>Download for Mac
+      </a>
+      <p class="compatibility">Local prototype 0.21 · Apple silicon · macOS 26 or later</p>
+    </section>
+
+    <figure class="showcase" aria-label="Illustration of Mission Control with three similar windows outlined in pink, blue and green">
+      <div class="overview" aria-hidden="true">
+        <div class="spaces"><span></span><span></span><span></span></div>
+        <div class="windows">
+          <div class="window pink">
+            <div class="chrome"><i></i><i></i><i></i><b>Hermes Agent</b></div>
+            <div class="document"><span class="doc-heading">Design review</span><div class="line"></div><div class="line mid"></div><div class="line short"></div><div class="doc-block"></div></div>
+          </div>
+          <div class="window blue">
+            <div class="chrome"><i></i><i></i><i></i><b>Obsidian</b></div>
+            <div class="document"><span class="doc-heading">Release notes</span><div class="line"></div><div class="line mid"></div><div class="line short"></div><div class="doc-block"></div></div>
+          </div>
+          <div class="window mint">
+            <div class="chrome"><i></i><i></i><i></i><b>Finder</b></div>
+            <div class="document"><div class="line"></div><div class="line mid"></div><div class="line short"></div><div class="doc-block"></div></div>
+          </div>
+        </div>
+      </div>
+      <figcaption>Mission Control preview</figcaption>
+    </figure>
+
+    <section class="setup" aria-labelledby="setup-title">
+      <h2 id="setup-title">Try it on your Mac</h2>
+      <ol role="list">
+        <li><strong>Open Colorpanels</strong><span>Unzip the download and open the app.</span></li>
+        <li><strong>Choose your colors</strong><span>Enable Accessibility in System Settings, then use <b>Set Colors…</b> from the color-wheel menu.</span></li>
+        <li><strong>Open Mission Control</strong><span>Swipe up or press <kbd>Control</kbd> + <kbd>↑</kbd> to see your borders.</span></li>
+      </ol>
+      <p class="build-note">This download is an ad-hoc signed prototype for local testing.</p>
+    </section>
+  </main>
+</body>
+</html>
