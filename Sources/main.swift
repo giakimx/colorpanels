@@ -127,6 +127,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         status.button?.image = colorWheelIcon()
         status.button?.toolTip = "Colorpanels"
         let menu = NSMenu()
+        let heading = NSMenuItem(title: "Colorpanels", action: nil, keyEquivalent: "")
+        heading.attributedTitle = NSAttributedString(
+            string: heading.title,
+            attributes: [.font: NSFont.boldSystemFont(ofSize: NSFont.menuFont(ofSize: 0).pointSize)]
+        )
+        heading.isEnabled = false
+        menu.addItem(heading)
         menu.addItem(withTitle: "Set Colors…", action: #selector(showCurrentTabs), keyEquivalent: "")
         menu.addItem(withTitle: "Accessibility Settings…", action: #selector(openAccessibility), keyEquivalent: "")
         menu.addItem(.separator())
