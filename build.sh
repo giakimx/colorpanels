@@ -6,7 +6,8 @@ mkdir -p build
 staging="$(mktemp -d "${TMPDIR:-/tmp}/colorpanels.XXXXXX")"
 trap 'rm -rf "$staging"' EXIT
 bundle="$staging/Colorpanels.app"
-mkdir -p "$bundle/Contents/MacOS"
+mkdir -p "$bundle/Contents/MacOS" "$bundle/Contents/Resources"
+cp Resources/Colorpanels.icns "$bundle/Contents/Resources/Colorpanels.icns"
 
 cat > "$bundle/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>
@@ -15,9 +16,10 @@ cat > "$bundle/Contents/Info.plist" <<'PLIST'
 <key>CFBundleIdentifier</key><string>app.colorpanel.prototype</string>
 <key>CFBundleName</key><string>Colorpanels</string>
 <key>CFBundleExecutable</key><string>Colorpanels</string>
+<key>CFBundleIconFile</key><string>Colorpanels.icns</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleVersion</key><string>22</string>
-<key>CFBundleShortVersionString</key><string>0.22</string>
+<key>CFBundleVersion</key><string>23</string>
+<key>CFBundleShortVersionString</key><string>0.23</string>
 <key>LSMinimumSystemVersion</key><string>26.0</string>
 <key>NSHighResolutionCapable</key><true/>
 </dict></plist>
